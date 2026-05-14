@@ -1,0 +1,348 @@
+#<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retos Matemáticos PRO+</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#07111a,#0f2027,#203a43);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* TEXTO EN MOVIMIENTO */
+
+.marquee-top,
+.marquee-bottom{
+    position:fixed;
+    width:100%;
+    background:black;
+    color:#ff2d2d;
+    padding:7px;
+    font-weight:bold;
+    z-index:999;
+    white-space:nowrap;
+    overflow:hidden;
+    box-shadow:0 0 15px red;
+}
+
+.marquee-top{
+    top:0;
+}
+
+.marquee-bottom{
+    bottom:0;
+}
+
+.marquee-text{
+    display:inline-block;
+    padding-left:100%;
+    animation:mover 18s linear infinite;
+
+    text-shadow:
+    0 0 5px red,
+    0 0 10px red,
+    0 0 20px red,
+    0 0 40px red;
+}
+
+@keyframes mover{
+    0%{
+        transform:translateX(0%);
+    }
+
+    100%{
+        transform:translateX(-100%);
+    }
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:90px 20px 40px;
+}
+
+header h1{
+    font-size:45px;
+    color:#00e5ff;
+
+    text-shadow:
+    0 0 5px #00e5ff,
+    0 0 10px #00e5ff,
+    0 0 20px #00e5ff,
+    0 0 40px #00e5ff;
+}
+
+header p{
+    margin-top:15px;
+    font-size:22px;
+    color:white;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+/* TARJETAS */
+
+.tarjeta{
+    background:rgba(255,255,255,0.08);
+    border-radius:25px;
+    padding:25px;
+    transition:0.4s;
+
+    backdrop-filter:blur(6px);
+
+    box-shadow:
+    0 0 10px rgba(0,229,255,0.3),
+    0 0 25px rgba(0,229,255,0.2);
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px) scale(1.03);
+
+    box-shadow:
+    0 0 20px #00e5ff,
+    0 0 40px #00e5ff;
+}
+
+.tarjeta h2{
+    color:#00e5ff;
+    font-size:34px;
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 5px #00e5ff,
+    0 0 15px #00e5ff;
+}
+
+.tarjeta p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+/* BOTONES */
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:15px;
+    background:#00e5ff;
+    color:black;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+
+    transition:0.3s;
+
+    box-shadow:
+    0 0 10px #00e5ff,
+    0 0 20px #00e5ff;
+}
+
+button:hover{
+    transform:scale(1.07);
+
+    background:white;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+
+    margin-top:-5px;
+    margin-bottom:90px;
+
+    padding:40px;
+
+    font-size:65px;
+    font-weight:bold;
+
+    color:#ff2d2d;
+
+    text-shadow:
+    0 0 5px red,
+    0 0 10px red,
+    0 0 20px red,
+    0 0 40px red,
+    0 0 80px red;
+
+    position:relative;
+    z-index:5;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:700px){
+
+    header h1{
+        font-size:35px;
+    }
+
+    footer{
+        font-size:50px;
+    }
+
+    .tarjeta h2{
+        font-size:28px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TEXTO SUPERIOR -->
+
+<div class="marquee-top">
+    <div class="marquee-text">
+        ⚠ DERECHOS DE AUTOR PARA NICOLAS HERNANDEZ GOMEZ ⚠ DERECHOS DE AUTOR PARA NICOLAS HERNANDEZ GOMEZ ⚠
+    </div>
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>
+        INSTITUCIÓN EDUCATIVA <br>
+        PRESBÍTERO ANTONIO BERNAL
+    </h1>
+
+    <p>
+        Aprende • Practica • Domina
+    </p>
+
+</header>
+
+<!-- TARJETAS -->
+
+<div class="contenedor">
+
+    <div class="tarjeta">
+        <h2>📐 Perímetros y Áreas</h2>
+        <p>Calcula terrenos, cercas, áreas y perímetros.</p>
+        <button onclick="alert('Perímetros y áreas')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>🔢 Cuadrados Mágicos</h2>
+        <p>Completa cuadrados donde todas las filas suman igual.</p>
+        <button onclick="alert('Cuadrados mágicos')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>🔺 Triángulo Mágico</h2>
+        <p>Organiza números para completar el reto.</p>
+        <button onclick="alert('Triángulo mágico')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>📏 Teorema de Pitágoras</h2>
+        <p>Encuentra la hipotenusa y los lados.</p>
+        <button onclick="alert('Pitágoras')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>🧩 Sudoku</h2>
+        <p>Completa el tablero sin repetir números.</p>
+        <button onclick="alert('Sudoku')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>➕ Sumas Mágicas</h2>
+        <p>Encuentra combinaciones correctas.</p>
+        <button onclick="alert('Sumas mágicas')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>➖ Números Enteros</h2>
+        <p>Practica positivos y negativos.</p>
+        <button onclick="alert('Números enteros')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>🍕 Fracciones</h2>
+        <p>Aprende operaciones con fracciones.</p>
+        <button onclick="alert('Fracciones')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>📦 Conversión de Unidades</h2>
+        <p>Convierte metros, kilos, litros y más.</p>
+        <button onclick="alert('Conversión de unidades')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>💯 Porcentajes y Descuentos</h2>
+        <p>Calcula descuentos y porcentajes fácilmente.</p>
+        <button onclick="alert('Porcentajes')">
+            Entrar
+        </button>
+    </div>
+
+    <div class="tarjeta">
+        <h2>📊 Gráficos Estadísticos</h2>
+        <p>Interpreta tablas y gráficas.</p>
+        <button onclick="alert('Gráficos estadísticos')">
+            Entrar
+        </button>
+    </div>
+
+</div>
+
+<!-- BY NICC -->
+
+<footer>
+    🔥 by Nicc 🔥
+</footer>
+
+<!-- TEXTO INFERIOR -->
+
+<div class="marquee-bottom">
+    <div class="marquee-text">
+        ⚠ DERECHOS DE AUTOR PARA NICOLAS HERNANDEZ GOMEZ ⚠ DERECHOS DE AUTOR PARA NICOLAS HERNANDEZ GOMEZ ⚠
+    </div>
+</div>
+
+</body>
+</html>
